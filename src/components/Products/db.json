@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "image": "/inno1.svg",
+        "title": "ТРЕНАЖЕР ЛЕСТНИЦА TRUE PALISADE"
+    },
+    {
+        "id": 2,
+        "image": "/inno2.svg",
+        "title": "ФУНКЦИОНАЛЬНЫЙ ТРЕНИНГ С COMPOSITE STRENGTH"
+    },
+    {
+        "id": 3,
+        "image": "/inno3.svg",
+        "title": "РАМЫ ДЛЯ СТРЕЙТЧИНГА TRUE STRETCH"
+    },
+    {
+        "id": 4,
+        "image": "/inno4.svg",
+        "title": "ЛАТЕРАЛЬНЫЙ ТРЕНАЖЕР TRUE TRAVERSE"
+    },
+    {
+        "id": 5,
+        "image": "/inno5.svg",
+        "title": "БЕГОВАЯ ДОРОЖКА TRUE ALPINE RUNNER"
+    },
+    {
+        "id": 6,
+        "image": "/inno6.svg",
+        "title": "ЭЛЛИПТИЧЕСКИЙ ТРЕНАЖЕР TRUE SPECTRUM"
+    }
+]
