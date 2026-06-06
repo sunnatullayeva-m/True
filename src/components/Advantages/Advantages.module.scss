@@ -49,6 +49,7 @@
     width: 97.3%;
     min-height: 717px;
     background-image: url(' ../../../../assets/page3.svg ');
+    min-width: 400px;
     background-size: cover;
     background-position: center;
     display: flex;
@@ -163,41 +164,44 @@
         }
     }
 
-    /* Mobil qurilmalar uchun */
-    @media (max-width: 768px) {
-        .offerForm {
-            flex-direction: column;
-            align-items: center;
-
-            input,
-            .submitBtn {
-                width: 100%;
-                max-width: 100%;
-            }
-        }
-
-        .title {
-            font-size: 24px;
-        }
-    }
 }
 
-@media (max-width: 992px) {
+@media (max-width: 768px) {
+
+    .blueTitle {
+        font-size: 24px !important;
+    }
+
+    .blueDescription {
+        font-size: 12px !important;
+        padding: 0 15px;
+    }
+
+    .contentWrapper {
+        margin-top: 100px !important;
+    }
+
     .offerSection {
-        width: 100%;
+        position: relative;
+        min-height: 717px;
+        background-image: url(' ../../../../assets/page3.svg ');
+        min-width: 100px;
+    }
 
-        .contentWrapper {
-            margin-top: 50px;
+    .title {
+        font-size: 22px !important;
+    }
 
-            .offerForm {
-                flex-direction: column;
-                align-items: center;
-            }
+    .offerForm {
+        flex-direction: column;
 
-            input,
-            .submitBtn {
-                width: 90% !important;
-            }
+        input {
+            margin-left: 50px;
+        }
+
+        .submitBtn {
+            width: 250px;
+            margin-left: 70px;
         }
     }
 }

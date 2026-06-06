@@ -96,36 +96,43 @@
     }
 }
 
-@media (max-width: 992px) {
-    .section {
-        .body .wrapper {
-            flex-direction: column;
-        }
+@media (max-width: 768px) {
 
-        .head .mainTitle {
-            font-size: 24px;
-        }
+  .head {
 
-        .body .info {
-            padding: 40px 20px;
-            text-align: center;
-        }
-    }
-}
-
-
-@media (max-width: 992px) {
-    .section .body .wrapper {
-        flex-direction: column;
+    .mainTitle {
+      font-size: 22px !important;
     }
 
-    .info {
-        height: auto !important;
-        padding: 20px !important;
+    .subTitle {
+      font-size: 14px !important;
+    }
+  }
+
+  .wrapper {
+    flex-direction: column;
+  }
+
+  .map iframe {
+    width: 100% !important;
+    margin-left: 0 !important;
+    height: 600px;
+  }
+
+  .info {
+    width: 100% !important;
+    height: auto !important;
+    padding: 30px 20px !important;
+    text-align: center;
+
+    .dist {
+      font-size: 20px !important;
     }
 
-    .map {
-        min-height: 300px;
-        width: 100%;
+    .links a,
+    .address,
+    .time {
+      font-size: 18px !important;
     }
+  }
 }
