@@ -195,13 +195,10 @@
     .offerForm {
         flex-direction: column;
 
-        input {
-            margin-left: 50px;
-        }
-
+        input ,
+        
         .submitBtn {
             width: 250px;
-            margin-left: 70px;
         }
     }
 }
